@@ -1,0 +1,15 @@
+# Ignore all virtual environments in any subfolder
+venv/
+.venv/
+
+# Ignore all environment files
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# OS and IDE files
+.DS_Store
+.vscode/
+.idea/
