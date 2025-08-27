@@ -10,7 +10,7 @@ Welcome to my portfolio of intelligent agent systems built with the `openai-agen
 | ------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | 📁 [RFP Response Assistant](./rfp-response-agent/)     | An AI system that automates the drafting of RFP (Request for Proposal) responses using a knowledge base. | Multi-Step Handoffs, Custom Tools, Guardrails, Persistent Sessions                           |
 | 📁 [Finance Research Agent](./finance-research-agent/) | An agent that gathers real-time news and financial data to generate market intelligence briefings.       | External API Tools, Custom Handoffs (Alerts), Agentic Workflow Orchestration, Data Synthesis |
-| 📁 _(Your Next Project)_                               | _(A brief, compelling description.)_                                                                     | _(List the key SDK features you used.)_                                                      |
+|                                                        |
 
 ---
 
